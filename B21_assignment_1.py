@@ -1,15 +1,22 @@
 #CLASS SN : B21
+#STUDENT SCORE ANALYZER
 
 students = []
 while True:
-    name = input("\nEnter student name (or 'done' to finish): ").strip()
+    name = input("Enter student name (or 'done' to finish): ").strip()
 
-    if name.lower() == "done":
+    if name == "done":
         break
 
     if name == "":
-        print("Name cannot be empty. Try again.")
+        print("Student name cannot be empty. Try again.")
         continue
+    
+    if name.isdigit():
+        print("Invalid name. Names cannot be just numbers. Try again.")
+        continue
+    
+
 
     scores = []
 
@@ -29,7 +36,7 @@ while True:
                 scores.append(score)
                 break 
             
-    student = {
+    student = {  
         "name": name,
         "scores": scores,
         "average": None,
@@ -77,7 +84,6 @@ for student in students:
         student["grade"] = "F"
 
 
-# FIND TOP PERFORMER — NO max() ALLOWED
 
 top_student = None
 top_average = 0

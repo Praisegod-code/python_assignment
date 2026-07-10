@@ -1,4 +1,4 @@
-# student score analyzer
+# student score analyzer pro
 #CLASS SN : B21
 
 def get_score(prompt):
@@ -9,9 +9,10 @@ def get_score(prompt):
             if 0 <=  score <= 100:
                 return score
             else:
-                print("Score must be between 0 and 100. Try again.")
+                print("Score must be between 0 and 100.")
         except ValueError:
-            print("Please enter a valid number.")
+            print("Enter a valid number.")
+            
 def main():
     print("=== Student Score Analyzer ===")
     while True:
@@ -20,10 +21,8 @@ def main():
         score2 = get_score("Enter score 2 (0-100): ")
         score3 = get_score("Enter score 3 (0-100): ")
 
-        # Calculate average
+        # Calculate average and Determine pass or fail
         average = (score1 + score2 + score3) / 3
-
-        # Determine pass or fail
         result = "PASS" if average >= 50 else "FAIL"
 
         # Print formatted summary
@@ -37,7 +36,7 @@ def main():
         # Ask to continue
         again = input("\nAnother student? (yes/no): ").strip().lower()
         if again != "yes":
-            print("Goodbye!")
+            print("Byeee!")
             break
 
 

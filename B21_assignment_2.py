@@ -1,4 +1,5 @@
 #CLASS SN : B21
+#GRADE SUMMARY & STUDENT CARD
 def grade_summary(*args, subject="General"):
     if not args:
         return "No scores provided."
@@ -44,7 +45,7 @@ def student_card(name, cohort, **kwargs):
 
     print()
     for label, value in fields.items():
-        print(f"{label.ljust(12)}: {value}")
+        print(f"{label}: {value}")
     print()
 
 
@@ -52,7 +53,7 @@ print("=== student_card Tests ===")
 
 student_card(
     "Ada Okafor", 3,
-    track="Data Engineering",
+    track="Data Engeenering",
     level="Intermediate"
 )
 
@@ -60,7 +61,7 @@ student_card(
     "Chukwuemeka Eze", 2,
     track="Backend Development",
     level="Advanced",
-    email="emeka@example.com"
+    email="emekae@gmail.com"
 )
 
-student_card("Zara Bello", 3)
+student_card("Bethel MIracle", 3)
